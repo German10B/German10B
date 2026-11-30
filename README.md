@@ -9,6 +9,8 @@
 - Administración de sistemas y sistemas operativos.
 - Redes y comunicación entre dispositivos.
 - Automatización y scripting.
+- Arduino y hardware.
+- GrapheneOS y ROMs personalizadas.
 - Nuevas tecnologías y aprendizaje continuo.
 
 ## Mi objetivo
