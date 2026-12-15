@@ -3,6 +3,9 @@
 - Prácticas y trabajos relacionados con ASIR.
 - Proyectos personales y experimentos informáticos.
 - Documentación técnica y aprendizajes.
+- [mini-nortelog-k8s](https://github.com/German10B/mini-nortelog-k8s): servicios de una
+        empresa ficticia (web, envíos, PostgreSQL y Adminer) desplegados en un clúster k3d tras
+        Traefik, con pipeline de GitHub Actions que despliega el proyecto en cada push.
 
 ## Áreas de interés
 
